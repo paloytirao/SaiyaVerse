@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaiyaVerse</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>SaiyaVerse</h1>
+
+  <div class="controls">
+    <select id="raceFilter">
+      <option value="all">All Races</option>
+      <option value="Saiyan">Saiyan</option>
+      <option value="Human">Human</option>
+      <option value="Android">Android</option>
+      <option value="Namekian">Namekian</option>
+      <option value="Frieza Race">Frieza Race</option>
+    </select>
+
+    <input id="search" type="text" placeholder="Search character...">
+
+    <button id="themeToggle" class="theme-toggle">
+      <span class="icon">🌙</span>
+    </button>
+  </div>
+</header>
+
+<div class="tabs">
+  <button class="tab active" data-type="characters">Characters</button>
+  <button class="tab" data-type="transformations">Transformations</button>
+  <button class="tab" data-type="planets">Planets</button>
+</div>
+
+<main>
+  <section id="cards" class="grid"></section>
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeModal">&times;</span>
+    <img id="modalImg">
+    <h2 id="modalName"></h2>
+    <p id="modalRace"></p>
+    <p id="modalKi"></p>
+    <p id="modalDesc"></p>
+    <div id="transformationsBox"></div>
+  </div>
+</div>
+
+<footer>
+  © 2025 SaiyaVerse — Anime-inspired fan project
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

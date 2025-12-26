@@ -1,5 +1,3 @@
-# SaiyaVerse
-
 # 🌌 SaiyaVerse
 
 SaiyaVerse is a **Dragon Ball–inspired web application** that lets users explore **characters, transformations, and planets** from the Dragon Ball universe using a public API.  
